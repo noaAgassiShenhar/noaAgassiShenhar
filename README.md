@@ -1,6 +1,6 @@
 # Hi, I'm Noa 👋
 
-I'm looking for a junior software development role and especially enjoy working with C++ and Java.
+I'm looking for a junior software development role and especially enjoy working with C/C++ and Java.
 
 ## About Me
 
