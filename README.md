@@ -4,7 +4,7 @@ I'm looking for a junior software development role and especially enjoy working 
 
 ## About Me
 
-I hold a B.Sc. in Computer Science from the Multi-Disciplinary Academic Center in Jerusalem (GPA: 83/100). I particularly enjoy solving problems with algorithms and data structures. My project experience includes object-oriented programming, natural language processing, large-scale data analysis, and full-stack development.
+I hold a B.Sc. in Computer Science from the Multi-Disciplinary Academic Center in Jerusalem (GPA: 83). I particularly enjoy solving problems with algorithms and data structures. My project experience includes object-oriented programming, natural language processing, large-scale data analysis, and full-stack development.
 
 ## Featured Project — Lesson Management System
 
